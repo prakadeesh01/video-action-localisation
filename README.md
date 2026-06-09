@@ -211,7 +211,7 @@ Spatial augmentation (random flip, crop, brightness) gives the largest gain (+3.
 
 ## 🌐 Live Demo
 
-Try the model on your own video at the [Hugging Face Spaces demo](https://huggingface.co/spaces/prakadeesh01/video-action-localisation).
+Try the model on your own video at the [Hugging Face Spaces demo](https://huggingface.co/spaces/pragi007/video_action_localisation_server).
 
 ---
 
