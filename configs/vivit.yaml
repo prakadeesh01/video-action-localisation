@@ -1,0 +1,37 @@
+# =============================================================================
+# VIVIT MODEL CONFIGURATION
+# =============================================================================
+# This file overrides the base configuration (base.yaml) for the ViViT model.
+# ViViT uses a long temporal context (32 frames) and therefore a much smaller
+# batch size (2) to stay within memory limits.
+# =============================================================================
+
+# ─────────────────────────────────────────────────────────────────────────────
+# MODEL IDENTIFIER AND PRE‑TRAINED CHECKPOINT
+# ─────────────────────────────────────────────────────────────────────────────
+model_name: vivit
+pretrained_checkpoint: "google/vivit-b-16x2-kinetics400"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# MODEL-SPECIFIC PREPROCESSING
+# ─────────────────────────────────────────────────────────────────────────────
+# ViViT uses 32 frames per clip to model long‑range temporal dependencies.
+num_frames: 32
+
+# Spatial resolution is 224×224 (same as other models).
+image_size: 224
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TRAINING HYPERPARAMETER OVERRIDES
+# ─────────────────────────────────────────────────────────────────────────────
+training:
+  # Batch size is reduced to 2 because 32 frames per clip significantly
+  # increases memory usage. On a 24 GB GPU, batch size 2 is safe.
+  batch_size: 2
+
+  # ViViT often benefits from a lower learning rate (5e-5) to avoid
+  # destabilising the pre‑trained weights.
+  lr: 5e-5
+
+# All other parameters (epochs, patience, weight_decay, scheduler, etc.)
+# are taken from base.yaml.

@@ -1,0 +1,72 @@
+{
+  "checkpoint": "checkpoints/detr_best.pt",
+  "frame_map_at_05": 0.6667,
+  "video_map_at_05": 0.8009,
+  "per_class_frame_ap": {
+    "brush_hair": 0.9091,
+    "catch": 0.7273,
+    "clap": 0.5455,
+    "climb_stairs": 0.6364,
+    "golf": 0.9091,
+    "jump": 0.5455,
+    "kick_ball": 0.2727,
+    "pick": 0.9091,
+    "pour": 0.9091,
+    "pullup": 0.9091,
+    "push": 0.9091,
+    "run": 0.6364,
+    "shoot_ball": 0.9091,
+    "shoot_bow": 0.9091,
+    "shoot_gun": 0.5455,
+    "sit": 0.5455,
+    "stand": 0.7273,
+    "swing_baseball": 0.7273,
+    "throw": 0.1818,
+    "walk": 0.4545,
+    "wave": 0.1818
+  },
+  "top5_classes": [
+    {
+      "class": "brush_hair",
+      "ap": 0.9091
+    },
+    {
+      "class": "golf",
+      "ap": 0.9091
+    },
+    {
+      "class": "pick",
+      "ap": 0.9091
+    },
+    {
+      "class": "pour",
+      "ap": 0.9091
+    },
+    {
+      "class": "pullup",
+      "ap": 0.9091
+    }
+  ],
+  "bottom5_classes": [
+    {
+      "class": "sit",
+      "ap": 0.5455
+    },
+    {
+      "class": "walk",
+      "ap": 0.4545
+    },
+    {
+      "class": "kick_ball",
+      "ap": 0.2727
+    },
+    {
+      "class": "throw",
+      "ap": 0.1818
+    },
+    {
+      "class": "wave",
+      "ap": 0.1818
+    }
+  ]
+}
